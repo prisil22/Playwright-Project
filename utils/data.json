@@ -1,0 +1,23 @@
+{
+    "messages": {
+        "loginMessage": "You logged into a secure area!",
+        "invalidUsernameMesage": "Your username is invalid!",
+        "invalidPasswordMessage": "Your password is invalid!",
+        "logoutMessage": "You logged out of the secure area!",
+        "invalidSecurePageAccess": "You must login to view the secure area!"
+    },
+    "users": {
+        "validUser": {
+            "username": "tomsmith",
+            "password": "SuperSecretPassword!"
+        },
+        "invalidUsername": {
+            "username": "prisila",
+            "password": "SuperSecretPassword!"
+        },
+        "invalidPassword": {
+            "username": "tomsmith",
+            "password": "SuperSecret"
+        }
+    }
+}
